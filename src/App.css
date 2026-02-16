@@ -1,42 +1,24 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
 .card {
-  padding: 2em;
+    border: 1px solid;
+    border-radius: 10px ;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.233);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 40px;
+    margin: 10px;
+    text-align: center;
+    display: inline-block;
+    mask-border-width: 250px;
+
 }
 
-.read-the-docs {
-  color: #888;
+.card .cardPicture {
+    max-width: 60%;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
 }
+/* jika ingin tambahin desain di card tambahin dulu kata .card baru class yg dimau
+abistu pasang clasname lagi di code yg diinginkan */
