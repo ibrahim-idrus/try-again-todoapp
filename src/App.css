@@ -22,3 +22,15 @@
 }
 /* jika ingin tambahin desain di card tambahin dulu kata .card baru class yg dimau
 abistu pasang clasname lagi di code yg diinginkan */
+
+.Navbar {
+  display: block;
+  color: white;
+  text-align: left;
+  padding: 14px 16px;
+  text-decoration: none;
+ background-color: #537D96;
+ 
+    
+}
+
